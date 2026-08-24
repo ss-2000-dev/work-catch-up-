@@ -9,6 +9,7 @@
 - `project-management.md` — プロジェクトマネジメント基礎(受け入れ条件のGiven/When/Then等)
 - `definition-of-done.md` — 完了の定義(DoD)ガイド。**縦切り(機能単位)/横切り(工程単位)の考え方の元ネタ**
 - `front-end.md` — フロントエンド基礎(ブラウザの仕組み、HTTP通信など)の解説
+- `useNavigateとContextの基礎知識.md` — React Routerの`useNavigate`/`useLocation`(navigateの`state`引数含む)と、`AppContext`のような実務でのContext命名慣習を解説。`front-end.md`の2-7/2-8の発展編。**`front-end/`のサンプルはこれらを使わない方針(下記参照)のため、業務コードを読むための知識として独立させている**
 - `試験-テストの基礎知識.md` — ソフトウェアテストの基礎知識
 - `システム開発フェーズ-具体例-TaskFlow.md` — TaskFlowを題材にしたシステム開発フェーズの解説
 - `トレーサビリティマトリクス-具体例-ポイント交換.md` — トレーサビリティマトリクスの具体例

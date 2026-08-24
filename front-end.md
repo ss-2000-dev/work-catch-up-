@@ -597,6 +597,8 @@ Contextを使わない場合、`theme` を必要とする深い階層のコン�
 - 特定の1コンポーネントとその直接の子だけで完結する状態 → `useState` で十分
 - アプリ全体やかなり広い範囲で共有したい状態(ログインユーザー情報、テーマ設定など) → Context、または規模が大きい場合はRedux/Zustandなどのライブラリを検討
 
+業務コードでよく見る`AppContext`のような命名パターンや、専用フック(`useAppContext`)の作り方など、実践的な形は[useNavigateとContextの基礎知識.md](useNavigateとContextの基礎知識.md)で詳しく解説しています。
+
 ---
 
 ## 2-8. React Router(ルーティングの基礎)
@@ -633,6 +635,8 @@ function UserDetail() {
 ```
 
 `<Link>` タグを使うことで、通常の `<a>` タグと違いページの再読み込みなしに画面遷移ができます。これがSPAらしい挙動の中心部分です。
+
+コードから遷移を実行する`useNavigate`や、今のURL情報を読む`useLocation`(`navigate`で渡した`state`の受け取り方を含む)は、業務コードで頻出するわりに理解しづらいポイントのため、[useNavigateとContextの基礎知識.md](useNavigateとContextの基礎知識.md)で別途詳しく解説しています。
 
 ---
 
